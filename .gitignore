@@ -1,0 +1,35 @@
+node_modules
+.env
+.env.local
+coverage
+coverage.json
+typechain
+typechain-types
+
+# Hardhat files
+cache
+artifacts
+
+# Next.js
+.next
+out
+dist
+build
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Migration scripts
+migrate_script.py
+new_repo_setup.py
+
+# Submodule artifacts
+chinchin/node_modules
+chinchin/cache
+chinchin/artifacts
+chinchin/.env
